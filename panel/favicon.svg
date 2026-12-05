@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" x1="0.5" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#14182B"/>
+      <stop offset="44%" stop-color="#0B0E1A"/>
+      <stop offset="100%" stop-color="#05060C"/>
+    </linearGradient>
+    <radialGradient id="coreGlow" cx="50%" cy="51%" r="46%">
+      <stop offset="0%" stop-color="#FF1E4C" stop-opacity="0.32"/>
+      <stop offset="42%" stop-color="#D60934" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#05060C" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rimSheen" cx="18%" cy="12%" r="54%">
+      <stop offset="0%" stop-color="#94A3FF" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="topFill" x1="0" y1="0.2" x2="1" y2="0.6">
+      <stop offset="0%" stop-color="#FF3D64"/>
+      <stop offset="48%" stop-color="#D9103E"/>
+      <stop offset="85%" stop-color="#800524"/>
+      <stop offset="100%" stop-color="#4D0216"/>
+    </linearGradient>
+    <linearGradient id="botFill" x1="0" y1="0.4" x2="1" y2="0.8">
+      <stop offset="0%" stop-color="#4D0216"/>
+      <stop offset="20%" stop-color="#860627"/>
+      <stop offset="56%" stop-color="#D9103E"/>
+      <stop offset="100%" stop-color="#FF3B63"/>
+    </linearGradient>
+    <linearGradient id="diagFill" x1="0.88" y1="0" x2="0.12" y2="1">
+      <stop offset="0%" stop-color="#FF8DA3"/>
+      <stop offset="22%" stop-color="#FF2B55"/>
+      <stop offset="62%" stop-color="#EA103F"/>
+      <stop offset="100%" stop-color="#B80A33"/>
+    </linearGradient>
+    <linearGradient id="diagRim" x1="0.85" y1="0" x2="0.15" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.62"/>
+      <stop offset="38%" stop-color="#FFC2CE" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+    </linearGradient>
+    <filter id="backShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#000000" flood-opacity="0.75"/>
+    </filter>
+    <filter id="diagShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="-6" dy="6" stdDeviation="18" flood-color="#120006" flood-opacity="0.88"/>
+    </filter>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <rect width="1024" height="1024" fill="url(#coreGlow)"/>
+  <rect width="1024" height="1024" fill="url(#rimSheen)"/>
+  <g filter="url(#backShadow)">
+    <path d="M 300 232 L 750 232 Q 778 232 764 257 L 703 338 Q 689 360 661 360 L 272 360 Q 244 360 250 333 L 266 259 Q 272 232 300 232 Z" fill="url(#topFill)"/>
+    <path d="M 363 664 L 752 664 Q 780 664 774 691 L 758 765 Q 752 792 724 792 L 274 792 Q 246 792 260 767 L 321 686 Q 335 664 363 664 Z" fill="url(#botFill)"/>
+  </g>
+  <g filter="url(#diagShadow)">
+    <path d="M 654 232 L 752 232 Q 780 232 764 256 L 414 768 Q 398 792 370 792 L 272 792 Q 244 792 260 768 L 610 256 Q 626 232 654 232 Z" fill="url(#diagFill)" stroke="url(#diagRim)" stroke-width="2.6"/>
+  </g>
+</svg>
